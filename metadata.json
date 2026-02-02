@@ -1,0 +1,5 @@
+{
+  "name": "INTOSAI WGEA - Thai Audit Office AI Assistant",
+  "description": "A comprehensive web portal for the State Audit Office of Thailand's WGEA project, featuring Google Sheets integration, multi-language support (TH/EN), and a Gemini-powered AI assistant for auditing queries.",
+  "requestFramePermissions": []
+}
